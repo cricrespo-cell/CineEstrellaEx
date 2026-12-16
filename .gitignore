@@ -1,0 +1,33 @@
+# Maven / Java build output
+target/
+out/
+build/
+dist/
+*.class
+
+# IntelliJ IDEA and local project state
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Other IDEs
+.vscode/
+.classpath
+.project
+.settings/
+.nbproject/private/
+
+# Local secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+config-local.properties
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Wrapper scripts are incomplete without .mvn/wrapper metadata
+mvnw
+mvnw.cmd
